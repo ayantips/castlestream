@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized Castle Crown / Turret + Play Triangle -->
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M30,36 L38,36 L38,44 L44,44 L44,34 L50,34 L50,44 L58,44 L58,34 L64,34 L64,44 L70,44 L70,36 L78,36 L78,74 L30,74 Z" />
+    <path
+        android:fillColor="#0A0B0F"
+        android:pathData="M48,50 L48,66 L63,58 Z" />
+</vector>
